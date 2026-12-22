@@ -33,16 +33,31 @@
 
 // call back hell : basically fnc in fnc
 
-setTimeout(() => {
-  console.log("t1");
-  setTimeout(() => {
-    console.log("t2");
-    setTimeout(() => {
-      console.log("t3");
+// setTimeout(() => {
+//   console.log("t1");
+//   setTimeout(() => {
+//     console.log("t2");
+//     setTimeout(() => {
+//       console.log("t3");
 
-      setTimeout(() => {
-        console.log("t4");
-      }, 1000);
-    }, 1000);
-  }, 1000);
-}, 1000);
+//       setTimeout(() => {
+//         console.log("t4");
+//       }, 1000);
+//     }, 1000);
+//   }, 1000);
+// }, 1000);
+
+// promise
+
+
+let pr =new Promise((res,rev)=>{
+setTimeout(()=>
+{let rn= Math.floor(Math.random()*10);
+if(rn>5) res("resolve "+rn);
+else rev("rejected "+rn)},2000)
+
+})
+
+pr
+.then(function(val){ console.log(val)})
+.catch(function(val){console.log(val);})
