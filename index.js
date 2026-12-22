@@ -49,7 +49,6 @@
 
 // promise
 
-
 // let pr =new Promise((res,rev)=>{
 // setTimeout(()=>
 // {let rn= Math.floor(Math.random()*10);
@@ -61,7 +60,6 @@
 // pr
 // .then(function(val){ console.log(val)})
 // .catch(function(val){console.log(val);})
-
 
 // // asyn its for better handling of .then and .catch
 
@@ -75,3 +73,13 @@
 //   }
 // }
 // pk()
+
+// fethc promise based fnc hai
+fetch("https://randomuser.me/api/")
+  .then((rawdata) => {
+    //console.log(rawdata);// you cant reach actual data from this
+    return rawdata.json();
+  })
+  .then((data) => {
+    console.log(data.results[0].name.first);
+  });
