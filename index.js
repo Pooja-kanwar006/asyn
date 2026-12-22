@@ -17,16 +17,32 @@
 // setTimeout(greet,2000)
 
 // callbacks
-function pro(user, fb) {
-  setTimeout(() => {
-    console.log(user);
-  }, 2000);
+// function pro(user, fb) {
+//   setTimeout(() => {
+//     console.log(user);
+//   }, 2000);
 
-  fb({ usern: user });
-}
+//   fb({ usern: user });
+// }
 
-pro("pooja", (e) => {
+// pro("pooja", (e) => {
+//   setTimeout(() => {
+//     console.log(e );
+//   }, 2000);
+// });
+
+// call back hell : basically fnc in fnc
+
+setTimeout(() => {
+  console.log("t1");
   setTimeout(() => {
-    console.log(e );
-  }, 2000);
-});
+    console.log("t2");
+    setTimeout(() => {
+      console.log("t3");
+
+      setTimeout(() => {
+        console.log("t4");
+      }, 1000);
+    }, 1000);
+  }, 1000);
+}, 1000);
