@@ -50,14 +50,28 @@
 // promise
 
 
-let pr =new Promise((res,rev)=>{
-setTimeout(()=>
-{let rn= Math.floor(Math.random()*10);
-if(rn>5) res("resolve "+rn);
-else rev("rejected "+rn)},2000)
+// let pr =new Promise((res,rev)=>{
+// setTimeout(()=>
+// {let rn= Math.floor(Math.random()*10);
+// if(rn>5) res("resolve "+rn);
+// else rev("rejected "+rn)},2000)
 
-})
+// })
 
-pr
-.then(function(val){ console.log(val)})
-.catch(function(val){console.log(val);})
+// pr
+// .then(function(val){ console.log(val)})
+// .catch(function(val){console.log(val);})
+
+
+// // asyn its for better handling of .then and .catch
+
+// async function pk()  {
+
+// try{
+// let on= await pr;
+// console.log(on)
+// }
+//   catch(err){console.log(err);
+//   }
+// }
+// pk()
